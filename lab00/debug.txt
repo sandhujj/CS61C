@@ -1,0 +1,12 @@
+OSTYPE='darwin24'
+BASH_VERSION='GNU bash, version 3.2.57(1)-release (arm64-apple-darwin24)
+Copyright (C) 2007 Free Software Foundation, Inc.'
+SH_VERSION='GNU bash, version 3.2.57(1)-release (arm64-apple-darwin24)
+Copyright (C) 2007 Free Software Foundation, Inc.'
+GIT_VERSION='git version 2.39.5 (Apple Git-154)'
+PYTHON3_VERSION='Python 3.9.13'
+PYTHON_VERSION='Python 3.9.13'
+PY_VERSION='gen-debug.sh: line 13: py: command not found'
+JAVA_VERSION='java version "20.0.1" 2023-04-18
+Java(TM) SE Runtime Environment (build 20.0.1+9-29)
+Java HotSpot(TM) 64-Bit Server VM (build 20.0.1+9-29, mixed mode, sharing)'
